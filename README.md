@@ -1,4 +1,4 @@
-# AstonCV
+# CV_Database
 
 A PHP and MySQL web application where students can register, build a short CV profile and browse a directory of other programmers. Built as a university module project.
 
